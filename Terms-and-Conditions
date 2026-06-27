@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Conditions – B-sync</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1f2937;
+      background: #f9fafb;
+      padding: 0 16px 60px;
+    }
+    .container { max-width: 740px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 40px 48px; margin-top: 40px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+    h1 { font-size: 28px; font-weight: 800; color: #6366f1; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: #9ca3af; margin-bottom: 36px; }
+    h2 { font-size: 18px; font-weight: 700; color: #111827; margin-top: 36px; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
+    p { margin-bottom: 14px; color: #374151; }
+    ul { margin: 10px 0 14px 20px; }
+    ul li { margin-bottom: 6px; color: #374151; }
+    a { color: #6366f1; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .highlight { background: #eef2ff; border-left: 4px solid #6366f1; border-radius: 6px; padding: 14px 18px; margin: 18px 0; }
+    .highlight p { margin: 0; }
+    .warning { background: #fff7ed; border-left: 4px solid #f97316; border-radius: 6px; padding: 14px 18px; margin: 18px 0; }
+    .warning p { margin: 0; color: #7c2d12; }
+    .contact-box { background: #f3f4f6; border-radius: 10px; padding: 18px 22px; margin-top: 14px; }
+    .contact-box p { margin-bottom: 4px; }
+    hr { border: none; border-top: 1px solid #e5e7eb; margin: 32px 0; }
+    @media (max-width: 600px) { .container { padding: 28px 20px; } }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <h1>Terms &amp; Conditions</h1>
+  <p class="meta">B-sync &nbsp;·&nbsp; Last updated: 27 June 2026 &nbsp;·&nbsp; Effective: 27 June 2026</p>
+
+  <div class="highlight">
+    <p>Please read these Terms and Conditions carefully before using B-sync. By creating an account or using the app, you agree to be bound by these terms. If you do not agree, do not use the app.</p>
+  </div>
+
+  <!-- 1 -->
+  <h2>1. Acceptance of Terms</h2>
+  <p>These Terms and Conditions ("Terms") govern your use of the B-sync mobile application ("the App", "B-sync", "we", "us"). By downloading, installing, or using the App, you confirm that you are at least 18 years of age and that you accept these Terms in full.</p>
+  <p>We may update these Terms from time to time. Continued use of the App after changes are posted constitutes your acceptance of the revised Terms.</p>
+
+  <!-- 2 -->
+  <h2>2. Description of Service</h2>
+  <p>B-sync is a shared financial and life management platform for couples and domestic partners. The App allows two linked users ("partners") to:</p>
+  <ul>
+    <li>Track shared and individual expenses and transactions</li>
+    <li>Create and manage shared budgets with expense categories and line items</li>
+    <li>Log income and view budget performance</li>
+    <li>Manage shared shopping lists and to-do items</li>
+    <li>View a shared calendar of financial events</li>
+  </ul>
+  <p>B-sync is a tool to assist with financial awareness and organisation. It is not a financial institution, bank, investment advisor, or credit provider. Nothing in the App constitutes financial, legal, or investment advice.</p>
+
+  <!-- 3 -->
+  <h2>3. Accounts and Eligibility</h2>
+  <p>To use B-sync you must:</p>
+  <ul>
+    <li>Be at least 18 years old</li>
+    <li>Provide accurate and complete information when creating your account</li>
+    <li>Keep your account credentials secure and not share them with others</li>
+    <li>Notify us immediately if you suspect unauthorised access to your account</li>
+  </ul>
+  <p>You are responsible for all activity that occurs under your account. We reserve the right to suspend or terminate accounts that violate these Terms.</p>
+
+  <!-- 4 -->
+  <h2>4. Partner Linking and Shared Data</h2>
+  <div class="highlight">
+    <p>By linking your account with a partner, you explicitly consent to sharing all data you create within the app — including transactions, budgets, income figures, shopping lists, and to-do items — with that partner in real time. Your partner consents to the same.</p>
+  </div>
+  <p>You understand and agree that:</p>
+  <ul>
+    <li>Any data you enter into a shared workspace is immediately visible to your linked partner</li>
+    <li>Either partner may pause (unlink) the partnership at any time. After pausing, both partners retain read-only access to all shared historical data; no new data can be added until the partnership is reactivated</li>
+    <li>When a partnership is paused, a snapshot of both partners' display names is saved to the partnership record. This snapshot is retained permanently to ensure historical data remains human-readable even if either account is later deleted</li>
+    <li>When the partnership is reactivated, both partners may choose to restore their shared history or begin a new, empty workspace</li>
+    <li>We are not responsible for disputes between partners arising from data visible within the app</li>
+    <li>We are not responsible for financial decisions made based on information displayed in the app</li>
+  </ul>
+
+  <!-- 5 -->
+  <h2>5. Account Deletion and Data</h2>
+  <p>You may delete your account at any time via Settings → Profile → Delete Account. When you do:</p>
+  <ul>
+    <li>Your personal profile (name, email, authentication credentials) is permanently deleted</li>
+    <li>Your financial contributions to any shared partnership are anonymised — your name is replaced with "Former Partner" — to preserve your former partner's financial records, unless you elect to remove your contributions entirely</li>
+    <li>Push notification tokens associated with your account are deleted immediately</li>
+    <li>Deletion is irreversible. We cannot recover a deleted account</li>
+  </ul>
+  <p>We will complete deletion within 30 days of your request as required by applicable law.</p>
+
+  <!-- 6 -->
+  <h2>6. Acceptable Use</h2>
+  <p>You agree not to use B-sync to:</p>
+  <ul>
+    <li>Enter false, misleading, or fraudulent financial information</li>
+    <li>Harass, abuse, or harm your linked partner or any other person</li>
+    <li>Attempt to reverse-engineer, decompile, or tamper with the App</li>
+    <li>Circumvent any security or access control measures</li>
+    <li>Use the App in any way that violates applicable law</li>
+    <li>Access another user's account without authorisation</li>
+    <li>Transmit malware, viruses, or other harmful code</li>
+  </ul>
+  <p>We reserve the right to suspend or terminate your account immediately and without notice if we determine you have violated these terms.</p>
+
+  <!-- 7 -->
+  <h2>7. Intellectual Property</h2>
+  <p>The App, including its design, code, graphics, and content created by us, is owned by B-sync and protected by copyright and other intellectual property laws. You may not copy, modify, distribute, or create derivative works of the App or its content without our written permission.</p>
+  <p>You retain ownership of all data you enter into the App (your transactions, budgets, notes, etc.). By entering data into a shared workspace, you grant your linked partner a licence to view that data as described in Section 4.</p>
+
+  <!-- 8 -->
+  <h2>8. Third-Party Services</h2>
+  <p>B-sync uses third-party services including Firebase (Google), Google Sign-In, Sign In with Apple, Sentry, and Expo. Your use of these services is subject to their respective terms and privacy policies. We are not responsible for the practices of these third parties.</p>
+  <p>Links or references to third-party services are provided for convenience. We do not endorse or assume responsibility for their content or practices.</p>
+
+  <!-- 9 -->
+  <h2>9. Disclaimers</h2>
+  <div class="warning">
+    <p><strong>B-sync is provided "as is" and "as available" without warranties of any kind.</strong> We do not warrant that the App will be uninterrupted, error-free, or free of viruses. We do not warrant the accuracy, completeness, or usefulness of any information in the App.</p>
+  </div>
+  <p>B-sync is not a financial advisor. Nothing in the App constitutes financial, investment, tax, or legal advice. You are solely responsible for your financial decisions. We strongly recommend consulting a qualified professional for financial guidance.</p>
+  <p>We are not responsible for any financial loss, dispute between partners, or other harm arising from your use of or reliance on the App.</p>
+
+  <!-- 10 -->
+  <h2>10. Limitation of Liability</h2>
+  <p>To the fullest extent permitted by applicable law, B-sync and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to:</p>
+  <ul>
+    <li>Loss of data</li>
+    <li>Financial loss arising from decisions made using the App</li>
+    <li>Disputes between partners</li>
+    <li>Service interruptions or outages</li>
+    <li>Unauthorised access to your account</li>
+  </ul>
+  <p>Our total liability to you for any claim arising from these Terms or your use of the App shall not exceed the amount you paid us in the 12 months preceding the claim (or $10 USD if you have paid nothing).</p>
+
+  <!-- 11 -->
+  <h2>11. Indemnification</h2>
+  <p>You agree to indemnify, defend, and hold harmless B-sync and its developers from any claim, demand, loss, liability, or expense (including reasonable legal fees) arising from: (a) your use of the App; (b) your violation of these Terms; (c) your violation of any third-party rights; or (d) any dispute between you and your linked partner.</p>
+
+  <!-- 12 -->
+  <h2>12. Termination</h2>
+  <p>We may suspend or terminate your access to B-sync at any time, with or without cause, and with or without notice. Upon termination, your right to use the App ceases immediately. Sections 7, 9, 10, 11, and 14 survive termination.</p>
+  <p>You may terminate your account at any time by deleting it within the App.</p>
+
+  <!-- 13 -->
+  <h2>13. Governing Law</h2>
+  <p>These Terms are governed by the laws of Jamaica, without regard to conflict of law principles. Any dispute arising from these Terms shall be resolved in the courts of Jamaica, except where mandatory consumer protection laws in your jurisdiction provide otherwise.</p>
+
+  <!-- 14 -->
+  <h2>14. Dispute Resolution</h2>
+  <p>Before filing any legal claim, you agree to contact us at <a href="mailto:legal@bsync.app">legal@bsync.app</a> and give us 30 days to resolve the issue informally. If we cannot reach a resolution, either party may pursue the matter in a court of competent jurisdiction.</p>
+  <p>You agree that any claim must be brought in your individual capacity and not as a plaintiff or class member in any purported class action or representative proceeding.</p>
+
+  <!-- 15 -->
+  <h2>15. Severability</h2>
+  <p>If any provision of these Terms is found to be unenforceable or invalid, that provision will be limited or eliminated to the minimum extent necessary, and the remaining provisions will continue in full force and effect.</p>
+
+  <!-- 16 -->
+  <h2>16. Entire Agreement</h2>
+  <p>These Terms, together with our <a href="./privacy-policy.html">Privacy Policy</a>, constitute the entire agreement between you and B-sync regarding your use of the App and supersede all prior agreements.</p>
+
+  <!-- 17 -->
+  <h2>17. Contact Us</h2>
+  <p>If you have questions about these Terms:</p>
+  <div class="contact-box">
+    <p><strong>B-sync</strong></p>
+    <p>General enquiries: <a href="mailto:support@bsync.app">support@bsync.app</a></p>
+    <p>Legal matters: <a href="mailto:legal@bsync.app">legal@bsync.app</a></p>
+    <p>Privacy: <a href="mailto:privacy@bsync.app">privacy@bsync.app</a></p>
+  </div>
+
+  <hr />
+  <p style="font-size: 13px; color: #9ca3af; text-align: center;">&copy; 2026 B-sync. All rights reserved.</p>
+
+</div>
+</body>
+</html>

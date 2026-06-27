@@ -6,311 +6,182 @@
   <title>Privacy Policy – B-sync</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       font-size: 16px;
       line-height: 1.7;
       color: #1f2937;
-      background: #ffffff;
-      padding: 0 16px;
-    }
-
-    .wrapper {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 48px 0 80px;
-    }
-
-    .brand {
-      display: inline-block;
-      background: #6366f1;
-      color: #ffffff;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      padding: 4px 12px;
-      border-radius: 20px;
-      margin-bottom: 24px;
-    }
-
-    h1 {
-      font-size: 32px;
-      font-weight: 800;
-      color: #111827;
-      margin-bottom: 8px;
-      line-height: 1.2;
-    }
-
-    .meta {
-      font-size: 14px;
-      color: #6b7280;
-      margin-bottom: 40px;
-    }
-
-    .intro {
-      background: #f0f0fe;
-      border-left: 4px solid #6366f1;
-      border-radius: 0 8px 8px 0;
-      padding: 16px 20px;
-      margin-bottom: 40px;
-      font-size: 15px;
-      color: #374151;
-    }
-
-    h2 {
-      font-size: 20px;
-      font-weight: 700;
-      color: #111827;
-      margin-top: 40px;
-      margin-bottom: 12px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid #e5e7eb;
-    }
-
-    h3 {
-      font-size: 16px;
-      font-weight: 600;
-      color: #374151;
-      margin-top: 20px;
-      margin-bottom: 8px;
-    }
-
-    p {
-      margin-bottom: 14px;
-      color: #374151;
-    }
-
-    ul {
-      margin: 8px 0 16px 20px;
-      color: #374151;
-    }
-
-    ul li {
-      margin-bottom: 6px;
-    }
-
-    a {
-      color: #6366f1;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .highlight-box {
       background: #f9fafb;
-      border: 1px solid #e5e7eb;
-      border-radius: 10px;
-      padding: 16px 20px;
-      margin: 16px 0;
+      padding: 0 16px 60px;
     }
-
-    .highlight-box p:last-child {
-      margin-bottom: 0;
-    }
-
-    .contact-box {
-      background: #f0f0fe;
-      border-radius: 12px;
-      padding: 20px 24px;
-      margin-top: 16px;
-    }
-
-    .contact-box p {
-      margin-bottom: 6px;
-    }
-
-    .contact-box p:last-child {
-      margin-bottom: 0;
-    }
-
-    hr {
-      border: none;
-      border-top: 1px solid #e5e7eb;
-      margin: 40px 0;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      body { background: #111827; color: #e5e7eb; }
-      h1, h2 { color: #f9fafb; }
-      h3 { color: #d1d5db; }
-      p, ul { color: #d1d5db; }
-      .meta { color: #9ca3af; }
-      h2 { border-color: #374151; }
-      .intro { background: #1e1b4b; color: #c7d2fe; border-color: #6366f1; }
-      .highlight-box { background: #1f2937; border-color: #374151; }
-      .highlight-box p { color: #d1d5db; }
-      .contact-box { background: #1e1b4b; }
-      .contact-box p { color: #c7d2fe; }
-      hr { border-color: #374151; }
-    }
+    .container { max-width: 740px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 40px 48px; margin-top: 40px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+    h1 { font-size: 28px; font-weight: 800; color: #6366f1; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: #9ca3af; margin-bottom: 36px; }
+    h2 { font-size: 18px; font-weight: 700; color: #111827; margin-top: 36px; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
+    p { margin-bottom: 14px; color: #374151; }
+    ul { margin: 10px 0 14px 20px; }
+    ul li { margin-bottom: 6px; color: #374151; }
+    a { color: #6366f1; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .highlight { background: #eef2ff; border-left: 4px solid #6366f1; border-radius: 6px; padding: 14px 18px; margin: 18px 0; }
+    .highlight p { margin: 0; }
+    .contact-box { background: #f3f4f6; border-radius: 10px; padding: 18px 22px; margin-top: 14px; }
+    .contact-box p { margin-bottom: 4px; }
+    hr { border: none; border-top: 1px solid #e5e7eb; margin: 32px 0; }
+    @media (max-width: 600px) { .container { padding: 28px 20px; } }
   </style>
 </head>
 <body>
-  <div class="wrapper">
+<div class="container">
 
-    <span class="brand">B-sync</span>
+  <h1>Privacy Policy</h1>
+  <p class="meta">B-sync &nbsp;·&nbsp; Last updated: 27 June 2026 &nbsp;·&nbsp; Effective: 27 June 2026</p>
 
-    <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: June 2026</p>
-
-    <div class="intro">
-      B-sync is a shared finance and life management app for couples. This policy explains what information we collect, how we use it, and the choices you have.
-    </div>
-
-    <!-- 1. Who we are -->
-    <h2>1. Who We Are</h2>
-    <p>B-sync is an independent mobile application. When this policy says "we," "us," or "our," it refers to the developer of B-sync. When it says "you," it refers to the person using the app.</p>
-    <p>If you have questions about this policy or your data, please contact us at the address listed at the end of this document.</p>
-
-    <!-- 2. What we collect -->
-    <h2>2. Information We Collect</h2>
-
-    <h3>2.1 Account Information</h3>
-    <p>When you create an account using Google Sign-In, we receive your name and email address from Google. We store these on your user profile so we can identify your account and display your name within the app.</p>
-
-    <h3>2.2 Profile Information</h3>
-    <p>You may provide a nickname and choose a color preference for your profile. These are stored on your account and shared with your linked partner so they can identify you within the app.</p>
-
-    <h3>2.3 Financial and Household Data</h3>
-    <p>The core purpose of B-sync is to help you and your partner manage shared finances. To do this, we store the following information you choose to enter:</p>
-    <ul>
-      <li>Transactions: amounts, categories, dates, notes, and who paid</li>
-      <li>Budgets: budget names, date ranges, spending categories, and line items</li>
-      <li>Income: monthly income figures and any additional income entries</li>
-      <li>Shopping lists and items</li>
-      <li>To-do tasks and their due dates</li>
-      <li>Recurring transaction definitions</li>
-    </ul>
-    <p>You control all of this information. You enter it voluntarily and can delete it at any time.</p>
-
-    <h3>2.4 Partnership Data</h3>
-    <p>When you link with a partner, a shared partnership record is created. This record connects your two accounts and stores shared settings such as your pay cycle start day, shared spending categories, and each partner's monthly income. Both you and your partner can read and write to this shared record while you are linked.</p>
-
-    <h3>2.5 Device and Notification Data</h3>
-    <p>If you grant permission, we store a push notification token on your account so we can send you notifications such as when your partner logs a transaction or a shopping list is completed. You can revoke this permission at any time in your device settings.</p>
-
-    <h3>2.6 Crash and Error Data</h3>
-    <p>We use Sentry to capture crash reports and error logs. These reports help us identify and fix bugs. Sentry receives information about the error that occurred, the device type, and the operating system version. We configure Sentry to exclude financial amounts, names, and email addresses from crash reports.</p>
-
-    <h3>2.7 Information We Do Not Collect</h3>
-    <ul>
-      <li>We do not collect your location</li>
-      <li>We do not access your contacts, camera, or microphone</li>
-      <li>We do not collect biometric data</li>
-      <li>We do not serve advertisements and do not share your data with advertising networks</li>
-      <li>We do not sell your data to any third party</li>
-    </ul>
-
-    <!-- 3. How we use it -->
-    <h2>3. How We Use Your Information</h2>
-    <p>We use the information we collect to:</p>
-    <ul>
-      <li>Provide the core features of the app (transaction tracking, budgets, shopping lists, to-dos)</li>
-      <li>Sync your data in real time with your linked partner</li>
-      <li>Send you notifications about activity relevant to you</li>
-      <li>Identify and fix bugs and crashes</li>
-      <li>Maintain and improve the app</li>
-    </ul>
-    <p>We do not use your financial data for any purpose other than displaying it back to you and your partner within the app.</p>
-
-    <!-- 4. Sharing -->
-    <h2>4. How We Share Your Information</h2>
-
-    <h3>4.1 With Your Partner</h3>
-    <p>The purpose of B-sync is to give both partners a shared view of your finances. Accordingly, the financial data you enter is visible to your linked partner in real time. When you unlink from a partner, their access to your data ends immediately.</p>
-
-    <h3>4.2 Third-Party Service Providers</h3>
-    <p>We use the following third-party services to operate the app:</p>
-
-    <div class="highlight-box">
-      <p><strong>Google Firebase (Firestore and Authentication)</strong><br />
-      All app data is stored in Google Firestore, a cloud database operated by Google. Firebase Authentication manages your sign-in session. Data is stored in Google Cloud data centers, primarily in the United States. Google's privacy policy is available at <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
-
-      <p><strong>Google Sign-In</strong><br />
-      We use Google Sign-In to authenticate your account. When you sign in, Google shares your name and email address with us. We do not receive your Google password.</p>
-
-      <p><strong>Sentry</strong><br />
-      We use Sentry for crash reporting and error monitoring. Sentry receives anonymised error data as described in section 2.6. Sentry's privacy policy is at <a href="https://sentry.io/privacy" target="_blank">sentry.io/privacy</a>.</p>
-
-      <p><strong>Expo (Push Notifications)</strong><br />
-      Push notifications are delivered via Expo's notification infrastructure, which uses Apple Push Notification Service (APNs) on iOS and Firebase Cloud Messaging (FCM) on Android. Notification payloads contain only generic information and never include financial amounts or personal details.</p>
-    </div>
-
-    <p>We do not share your information with any other third parties.</p>
-
-    <!-- 5. Data storage -->
-    <h2>5. Data Storage and Security</h2>
-    <p>All data is stored in Google Firestore. Data in transit is protected by HTTPS/TLS. Data at rest is encrypted using AES-256 by Google.</p>
-    <p>Access to your data is controlled by Firestore security rules. Only authenticated users who are members of a partnership can read or write that partnership's data. No other user can access your information.</p>
-    <p>We take security seriously. However, no system is completely secure. If you believe your account has been compromised, please contact us immediately.</p>
-
-    <!-- 6. Retention -->
-    <h2>6. Data Retention</h2>
-    <p>Your data is retained for as long as your account exists. When you delete your account, your personal data is deleted as described in section 7.3 below.</p>
-    <p>Crash reports in Sentry are retained for 90 days and then automatically deleted.</p>
-
-    <!-- 7. Your rights -->
-    <h2>7. Your Rights and Choices</h2>
-
-    <h3>7.1 Access</h3>
-    <p>You can view all the data associated with your account directly within the app at any time.</p>
-
-    <h3>7.2 Correction</h3>
-    <p>You can edit or delete any transaction, budget, shopping list, or to-do item directly within the app.</p>
-
-    <h3>7.3 Account Deletion</h3>
-    <p>You can permanently delete your account from within the app. To do this, go to <strong>Settings &gt; Profile &gt; Delete Account</strong>. You will be asked to type DELETE to confirm.</p>
-    <p>When you delete your account, the following happens:</p>
-    <ul>
-      <li>Your partner is notified and immediately unlinked from your account</li>
-      <li>Your transactions and recurring transactions are permanently deleted</li>
-      <li>Your user profile is permanently deleted</li>
-      <li>Your Firebase Authentication account is permanently deleted</li>
-    </ul>
-    <p>Shared data that belongs to your partnership (budgets, shopping lists, categories) may be retained for your partner's benefit if they are still using the app.</p>
-    <p>Deletion takes effect immediately. It cannot be reversed.</p>
-
-    <h3>7.4 Notification Preferences</h3>
-    <p>You can disable push notifications at any time in your device's system settings (Settings &gt; Notifications &gt; B-sync on iOS, or the equivalent on Android).</p>
-
-    <h3>7.5 Unlinking a Partner</h3>
-    <p>You can unlink from your partner at any time from <strong>Settings &gt; Profile &gt; Unlink Partner</strong>. After unlinking, your partner can no longer view your data and you can no longer view theirs.</p>
-
-    <!-- 8. Children -->
-    <h2>8. Children's Privacy</h2>
-    <p>B-sync is intended for adults aged 18 and over. We do not knowingly collect personal information from anyone under the age of 18. If you believe a minor has created an account, please contact us and we will delete the account promptly.</p>
-
-    <!-- 9. International -->
-    <h2>9. International Users</h2>
-    <p>B-sync is operated from Jamaica and uses Google's infrastructure, which stores data primarily in the United States. If you are located in the European Union, United Kingdom, or another region with data protection laws, please be aware that your data may be transferred to and processed in countries that may not have the same data protection standards as your country. By using the app, you consent to this transfer.</p>
-
-    <!-- 10. California -->
-    <h2>10. California Privacy Rights (CCPA)</h2>
-    <p>If you are a California resident, you have the right to know what personal information we collect, the right to delete your personal information, and the right to opt out of the sale of your personal information. We do not sell personal information. To exercise your other rights, please contact us using the details below.</p>
-
-    <!-- 11. Changes -->
-    <h2>11. Changes to This Policy</h2>
-    <p>We may update this privacy policy from time to time. When we do, we will update the "Last updated" date at the top of this page. If the changes are significant, we will notify you within the app. Your continued use of B-sync after changes are posted constitutes your acceptance of the updated policy.</p>
-
-    <!-- 12. Contact -->
-    <h2>12. Contact Us</h2>
-    <p>If you have questions about this privacy policy, your data, or want to request account deletion, please contact us:</p>
-
-    <div class="contact-box">
-      <p><strong>B-sync</strong></p>
-      <p>Email: <a href="mailto:privacy@bsync.app">privacy@bsync.app</a></p>
-      <p>You can also delete your account directly within the app at any time via Settings &gt; Profile &gt; Delete Account.</p>
-    </div>
-
-    <hr />
-
-    <p style="font-size: 13px; color: #9ca3af; text-align: center;">
-      &copy; 2026 B-sync. All rights reserved.
-    </p>
-
+  <div class="highlight">
+    <p>B-sync is a shared finance and life management app for couples. This policy explains exactly what data we collect, how we use it, who can see it, and what your rights are. We will never sell your personal information.</p>
   </div>
+
+  <!-- 1 -->
+  <h2>1. Who We Are</h2>
+  <p>B-sync ("we", "us", "our") is an independent mobile application. If you have any questions about this policy or your data, contact us at <a href="mailto:privacy@bsync.app">privacy@bsync.app</a>.</p>
+
+  <!-- 2 -->
+  <h2>2. Information We Collect</h2>
+
+  <p><strong>Account information</strong></p>
+  <ul>
+    <li>Email address and display name (when you register with email/password)</li>
+    <li>Name and email address provided by Google (when you sign in with Google)</li>
+    <li>Name and email address provided by Apple (when you sign in with Apple). Apple may provide your name only on the first sign-in; subsequent sign-ins will not re-transmit your name.</li>
+    <li>A nickname you choose to display within the app</li>
+    <li>An accent colour preference</li>
+  </ul>
+
+  <p><strong>Financial data you enter</strong></p>
+  <ul>
+    <li>Transaction amounts, categories, dates, notes, and payment methods</li>
+    <li>Budget names, expense categories, line items, and amounts</li>
+    <li>Income figures (base monthly income and any additional income entries)</li>
+    <li>Shopping lists and to-do items</li>
+    <li>Recurring transaction templates</li>
+  </ul>
+
+  <p><strong>Partnership data</strong></p>
+  <ul>
+    <li>Your linked partner's user ID and nickname</li>
+    <li>Partnership status (active, dissolved)</li>
+    <li>Date the partnership was created, and if applicable, paused</li>
+    <li>A snapshot of both partners' nicknames taken at the time a partnership is paused (<em>dissolvedUserNicknames</em>). This snapshot is stored permanently on the partnership record so that historical data remains readable even if either partner later deletes their account.</li>
+    <li>A list of past partnership IDs associated with your account (<em>archivedPartnershipIds</em>), enabling you to browse shared history from previous partnerships.</li>
+  </ul>
+
+  <p><strong>Device and usage data</strong></p>
+  <ul>
+    <li>Push notification tokens (stored to deliver notifications; removed when you sign out)</li>
+    <li>Crash reports and error logs (via Sentry, stripped of financial figures before transmission)</li>
+    <li>App version and device platform (iOS or Android)</li>
+  </ul>
+
+  <p>We do not collect your location, contacts, camera, microphone, or any sensor data.</p>
+
+  <!-- 3 -->
+  <h2>3. How We Use Your Information</h2>
+  <ul>
+    <li>To provide the core features of the app (budgets, transactions, shopping lists, to-dos)</li>
+    <li>To sync your data in real time with your linked partner</li>
+    <li>To send push notifications about shared transactions, budget alerts, and pay cycle events</li>
+    <li>To display your historical data when you browse past or archived partnerships</li>
+    <li>To diagnose crashes and fix bugs</li>
+    <li>To maintain account security</li>
+  </ul>
+  <p>We do not use your financial data for advertising, profiling, credit scoring, or any purpose beyond operating the app.</p>
+
+  <!-- 4 -->
+  <h2>4. Sharing Your Data With Your Partner</h2>
+  <div class="highlight">
+    <p>By linking with a partner in B-sync, you agree that all data you create within the shared workspace — transactions, budgets, shopping lists, to-dos, and income figures — is visible to your linked partner in real time.</p>
+  </div>
+  <p>This sharing is the core function of the app. Your partner can see everything you add, and you can see everything they add.</p>
+  <p><strong>When a partnership is paused (unlinked):</strong> Both partners retain read-only access to all shared historical data. No new data can be added until the partnership is reactivated. A snapshot of both partners' nicknames is saved to the partnership record at the time of pausing.</p>
+  <p><strong>When a partnership is reactivated:</strong> Both partners may choose to restore their shared history or start a completely fresh workspace. This choice is presented in the app at the time of relinking.</p>
+  <p><strong>When a partner deletes their account:</strong> Their personal profile (name, email, auth credentials) is permanently deleted. Their contributions to the shared financial record are anonymised — their nickname is replaced with "Former Partner" — so that your financial history remains intact. You retain full read access to the anonymised historical data.</p>
+
+  <!-- 5 -->
+  <h2>5. Third-Party Services</h2>
+  <p>We use the following third-party services to operate B-sync:</p>
+  <ul>
+    <li><strong>Firebase (Google LLC)</strong> — Authentication, Firestore database, and cloud storage. Your data is stored in Google Cloud infrastructure. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
+    <li><strong>Google Sign-In (Google LLC)</strong> — Optional authentication method. When used, Google provides your name and email to us. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+    <li><strong>Sign In with Apple (Apple Inc.)</strong> — Optional authentication method on iOS. Apple provides your name (first sign-in only) and email (or an anonymised relay address of your choosing). <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a></li>
+    <li><strong>Sentry (Functional Software, Inc.)</strong> — Crash reporting and error monitoring. We configure Sentry to strip financial amounts and personal identifiers from reports before transmission. <a href="https://sentry.io/privacy/" target="_blank">Sentry Privacy Policy</a></li>
+    <li><strong>Expo (Expo, Inc.)</strong> — App build and push notification infrastructure. <a href="https://expo.dev/privacy" target="_blank">Expo Privacy Policy</a></li>
+  </ul>
+  <p>We do not share your data with any advertising networks, data brokers, or analytics platforms.</p>
+
+  <!-- 6 -->
+  <h2>6. Data Storage and Security</h2>
+  <p>All data is stored in Google Firebase, which encrypts data at rest (AES-256) and in transit (TLS 1.3). Firebase data centres are located primarily in the United States.</p>
+  <p>We take the following measures to protect your data:</p>
+  <ul>
+    <li>Firestore security rules ensure users can only access data belonging to their own partnership</li>
+    <li>Authentication tokens are managed by Firebase and are never stored in plain text</li>
+    <li>Crash reports are scrubbed of financial data before leaving your device</li>
+    <li>We do not store passwords — authentication is delegated to Firebase, Google, or Apple</li>
+  </ul>
+  <p>No method of transmission or storage is 100% secure. We encourage you to use a strong, unique password and to sign out of shared devices.</p>
+
+  <!-- 7 -->
+  <h2>7. Data Retention</h2>
+  <p><strong>Active accounts:</strong> Your data is retained for as long as your account exists.</p>
+  <p><strong>Archived partnerships:</strong> When a partnership is paused and you later link with a new partner, the old partnership's data is archived. It remains readable by both former partners indefinitely and is not automatically deleted.</p>
+  <p><strong>Account deletion:</strong> When you delete your account through Settings → Profile → Delete Account, your personal profile and authentication credentials are permanently deleted within 30 days. Your financial contributions to any shared partnership are anonymised (not deleted) to preserve your former partner's financial records, unless you elect to remove your contributions entirely at the time of deletion.</p>
+  <p><strong>Push tokens:</strong> Removed immediately when you sign out or delete your account.</p>
+
+  <!-- 8 -->
+  <h2>8. Your Rights</h2>
+  <p>Depending on where you live, you may have the following rights:</p>
+  <ul>
+    <li><strong>Access:</strong> Request a copy of the personal data we hold about you</li>
+    <li><strong>Correction:</strong> Update inaccurate information (your nickname and email can be updated in-app)</li>
+    <li><strong>Deletion:</strong> Delete your account and personal data at any time via Settings → Profile → Delete Account, or by emailing us</li>
+    <li><strong>Portability:</strong> Request your data in a structured, machine-readable format</li>
+    <li><strong>Objection:</strong> Object to certain processing of your data</li>
+    <li><strong>Withdrawal of consent:</strong> Stop sharing data with your partner by pausing the partnership in Settings</li>
+  </ul>
+  <p>To exercise any of these rights, contact us at <a href="mailto:privacy@bsync.app">privacy@bsync.app</a> or use the in-app deletion flow.</p>
+
+  <!-- 9 -->
+  <h2>9. Children's Privacy</h2>
+  <p>B-sync is intended for users aged 18 and over. We do not knowingly collect personal information from anyone under 18. If you believe a minor has created an account, please contact us and we will delete it promptly.</p>
+
+  <!-- 10 -->
+  <h2>10. International Data Transfers</h2>
+  <p>B-sync is operated from Jamaica. Your data is stored on Google Firebase servers located primarily in the United States. By using the app, you consent to the transfer of your data to the United States and any other country where our service providers operate. We rely on Google's and Apple's standard contractual clauses and certifications for international data transfers where required by law.</p>
+
+  <!-- 11 -->
+  <h2>11. California Privacy Rights (CCPA)</h2>
+  <p>If you are a California resident, you have the right to know what personal information we collect, the right to delete your personal information, and the right to opt out of the sale of your personal information. We do not sell personal information. To exercise your rights, contact us at <a href="mailto:privacy@bsync.app">privacy@bsync.app</a>.</p>
+
+  <!-- 12 -->
+  <h2>12. European Privacy Rights (GDPR)</h2>
+  <p>If you are located in the European Economic Area, United Kingdom, or Switzerland, you have additional rights under the General Data Protection Regulation including the right to erasure, the right to restriction of processing, and the right to lodge a complaint with your local supervisory authority. Our legal basis for processing your data is the performance of a contract (providing the service you signed up for) and, where applicable, your consent. Contact us at <a href="mailto:privacy@bsync.app">privacy@bsync.app</a> to exercise any GDPR rights.</p>
+
+  <!-- 13 -->
+  <h2>13. Changes to This Policy</h2>
+  <p>We may update this privacy policy from time to time. When we do, we will update the "Last updated" date at the top of this page. If the changes are significant, we will notify you within the app. Your continued use of B-sync after changes are posted constitutes your acceptance of the updated policy.</p>
+
+  <!-- 14 -->
+  <h2>14. Contact Us</h2>
+  <p>If you have questions about this privacy policy, your data, or want to request account deletion:</p>
+  <div class="contact-box">
+    <p><strong>B-sync</strong></p>
+    <p>Email: <a href="mailto:privacy@bsync.app">privacy@bsync.app</a></p>
+    <p>You can also delete your account directly within the app at any time via Settings &gt; Profile &gt; Delete Account.</p>
+  </div>
+
+  <hr />
+  <p style="font-size: 13px; color: #9ca3af; text-align: center;">&copy; 2026 B-sync. All rights reserved.</p>
+
+</div>
 </body>
 </html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete Your Account — B-sync</title>
+<style>
+  :root {
+    --primary: #6366f1;
+    --primary-light: #eef2ff;
+    --text: #111827;
+    --text-sub: #4b5563;
+    --border: #e5e7eb;
+    --bg: #ffffff;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+
+  .header {
+    background: var(--primary);
+    color: #ffffff;
+    padding: 40px 24px 32px;
+    text-align: center;
+  }
+
+  .header h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 800;
+  }
+
+  .header p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.85;
+  }
+
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+
+  h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 32px 0 12px;
+    color: var(--text);
+  }
+
+  h2:first-of-type {
+    margin-top: 0;
+  }
+
+  p {
+    font-size: 15px;
+    color: var(--text-sub);
+    margin: 0 0 12px;
+  }
+
+  .steps {
+    background: var(--primary-light);
+    border-radius: 12px;
+    padding: 24px;
+    margin: 16px 0;
+  }
+
+  .steps ol {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  .steps li {
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 10px;
+  }
+
+  .steps li:last-child {
+    margin-bottom: 0;
+  }
+
+  .steps strong {
+    font-weight: 600;
+  }
+
+  .note {
+    border-left: 3px solid var(--primary);
+    padding: 12px 16px;
+    background: #fafafa;
+    border-radius: 6px;
+    font-size: 14px;
+    color: var(--text-sub);
+    margin: 20px 0;
+  }
+
+  .contact-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .contact-link:focus-visible,
+  a:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  .contact-link:hover {
+    text-decoration: underline;
+  }
+
+  footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 13px;
+    color: #9ca3af;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 480px) {
+    .header { padding: 32px 20px 28px; }
+    main { padding: 24px 20px 48px; }
+    .steps { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Delete Your Account</h1>
+    <p>B-sync — Shared Life OS for Couples</p>
+  </div>
+
+  <main>
+    <h2>How to delete your account</h2>
+    <p>
+      You can permanently delete your B-sync account and all associated data
+      directly from within the app. No need to contact support to do this.
+    </p>
+
+    <div class="steps">
+      <ol>
+        <li>Open the <strong>B-sync</strong> app and sign in.</li>
+        <li>Go to the <strong>Settings</strong> tab.</li>
+        <li>Tap <strong>Profile</strong>.</li>
+        <li>Scroll down and tap <strong>Delete Account</strong>.</li>
+        <li>Type <strong>DELETE</strong> in the confirmation field to confirm you understand this action is permanent.</li>
+        <li>Tap <strong>Confirm</strong>. Your account and data will be deleted immediately.</li>
+      </ol>
+    </div>
+
+    <div class="note">
+      Deleting your account is permanent and cannot be undone. If you are
+      linked with a partner, deleting your account also removes your access
+      to shared transaction history, budgets, and lists. Your partner's own
+      account and data are not affected.
+    </div>
+
+    <h2>What gets deleted</h2>
+    <p>
+      Deleting your account removes your profile, login credentials, and
+      personal data from B-sync's systems, including your nickname, email
+      association, transaction history, budgets, shopping lists, and to-do
+      items tied to your account.
+    </p>
+
+    <h2>Need help?</h2>
+    <p>
+      If you are unable to access the app or need assistance deleting your
+      account, contact us at
+      <a class="contact-link" href="mailto:bapps.support@gmail.com">bapps.support@gmail.com</a>
+      and we will process your deletion request within a reasonable time.
+    </p>
+  </main>
+
+  <footer>
+    B-sync · <a class="contact-link" href="privacy-policy.html">Privacy Policy</a>
+  </footer>
+
+</body>
+</html>
